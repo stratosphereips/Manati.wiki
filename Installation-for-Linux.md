@@ -1,0 +1,1 @@
+The process to install ManaTI in Linux is explained in the README file of the project. 
