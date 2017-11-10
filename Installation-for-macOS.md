@@ -92,7 +92,9 @@ REDIS_PASSWORD=, redis can be configured to use password. read the README.md for
 
 `python ./manage.py migrate`
 
-* Execute redis_worker.sh file (in background or another console).
+`python ./manage.py check_external_modules`
+
+* Execute redis_worker.sh file (in the background or another console).
 
 `./redis_worker.sh`
 
